@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soma Santhoshi | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(160deg, #EAF1F8 0%, #FAF7F2 45%, #FDF0E6 100%);
+    background-attachment: fixed;
+    color: #333333;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header {
+    background: linear-gradient(135deg, #2E4057 0%, #3E5875 55%, #5C7A9E 100%);
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+  }
+
+  header p {
+    font-size: 1.1rem;
+    color: #CBD5E0;
+    margin-bottom: 20px;
+  }
+
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .contact-links a {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #4C6584;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+  }
+
+  .contact-links a:hover {
+    background-color: #D97A46;
+  }
+
+  /* Sections */
+  section {
+    padding: 40px 20px;
+  }
+
+  section h2 {
+    font-size: 1.6rem;
+    color: #2E4057;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #D97A46;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+
+  .about p {
+    font-size: 1.05rem;
+    max-width: 750px;
+  }
+
+  /* Skills */
+  .skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .skill-tag {
+    background-color: #ffffff;
+    border: 1px solid #E0DACB;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #2E4057;
+  }
+
+  /* Cards for projects & experience */
+  .card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .card h3 {
+    color: #2E4057;
+    font-size: 1.2rem;
+    margin-bottom: 4px;
+  }
+
+  .card .meta {
+    color: #D97A46;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+
+  .card ul {
+    margin-left: 20px;
+  }
+
+  .card ul li {
+    margin-bottom: 6px;
+  }
+
+  /* Education */
+  .edu-item {
+    background-color: #ffffff;
+    border-left: 4px solid #D97A46;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+  }
+
+  .edu-item h3 {
+    color: #2E4057;
+    font-size: 1.05rem;
+  }
+
+  .edu-item .year {
+    color: #888;
+    font-size: 0.9rem;
+  }
+
+  /* Two column layout for certs/achievements */
+  .two-col {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .two-col > div {
+    flex: 1;
+    min-width: 280px;
+  }
+
+  .simple-list li {
+    margin-bottom: 8px;
+    list-style: none;
+    padding-left: 18px;
+    position: relative;
+  }
+
+  .simple-list li::before {
+    content: "•";
+    color: #D97A46;
+    position: absolute;
+    left: 0;
+    font-size: 1.2rem;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #2E4057;
+    color: #CBD5E0;
+    margin-top: 30px;
+    font-size: 0.9rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    header h1 {
+      font-size: 1.9rem;
+    }
+    section h2 {
+      font-size: 1.4rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>Soma Santhoshi</h1>
+    <p>B.Tech IT Student | AI & Machine Learning Enthusiast | Hyderabad, Telangana</p>
+    <div class="contact-links">
+      <a href="mailto:santhoshisoma730@gmail.com">Email</a>
+      <a href="tel:+917993057616">+91 7993057616</a>
+      <a href="https://github.com/santhoshi54" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/santhoshi-soma-25b24a31b" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <section class="about">
+      <h2>About Me</h2>
+      <p>Final-year B.Tech Information Technology student with a CGPA of 9.13, passionate about Artificial Intelligence, Machine Learning, and Data Science. Skilled in Python and Object-Oriented Programming, with a strong foundation in analytical thinking and problem-solving. I enjoy turning complex, real-world problems into smart, efficient solutions through clean code and data-driven thinking.</p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">HTML & CSS</span>
+        <span class="skill-tag">React.js</span>
+        <span class="skill-tag">NumPy</span>
+        <span class="skill-tag">Pandas</span>
+        <span class="skill-tag">Matplotlib</span>
+        <span class="skill-tag">Scikit-learn</span>
+        <span class="skill-tag">PyQt-5</span>
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">Git & GitHub</span>
+        <span class="skill-tag">Data Structures & Algorithms</span>
+        <span class="skill-tag">DBMS</span>
+        <span class="skill-tag">Operating Systems</span>
+        <span class="skill-tag">Computer Networks</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="card">
+        <h3>Adaptive Mock Interview Question Generator</h3>
+        <div class="meta">React, TypeScript, Vite, Tailwind CSS, shadcn/ui</div>
+        <ul>
+          <li>Built a responsive single-page application allowing users to select topics (Java, DSA, SQL) and difficulty levels for mock interview practice</li>
+          <li>Designed a clean, component-driven UI with reusable forms, dialogs, cards, and navigation</li>
+          <li>Implemented a score analysis system classifying performance into strong and weak topic areas</li>
+          <li>Developed adaptive retesting logic — weak topics prompt retakes, strong topics unlock higher-difficulty questions</li>
+          <li>Built a performance dashboard showing scores, progress trends, and topic-wise strengths/weaknesses</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Internship</h2>
+      <div class="card">
+        <h3>Research Intern — CSIR-NGRI (National Geophysical Research Institute), Hyderabad</h3>
+        <div class="meta">May 2026 – June 2026 | Project: HydroLens</div>
+        <ul>
+          <li>Developed a GIS-based Groundwater Analysis Desktop Application in Python, processing 1GB+ NetCDF satellite datasets to visualize Terrestrial Water Storage Anomaly trends across India (2002–2025)</li>
+          <li>Built an interactive PyQt5 GUI with real-time map visualization, region-wise selection, and time-series trend plotting</li>
+          <li>Integrated GeoPandas, Xarray, Matplotlib, and Shapely for spatial data processing and visualization</li>
+          <li>Optimized performance using QThread background threading and Xarray chunked lazy loading</li>
+          <li>Tool currently being prepared for publication in a peer-reviewed journal</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="edu-item">
+        <h3>B.Tech in Information Technology — Malla Reddy Engineering College for Women</h3>
+        <div class="year">2023 – 2027 | CGPA: 9.13</div>
+      </div>
+      <div class="edu-item">
+        <h3>Board of Intermediate Education — Narayana Junior College</h3>
+        <div class="year">2021 – 2023 | 96.8%</div>
+      </div>
+      <div class="edu-item">
+        <h3>Board of Secondary Education — Akshara Concept School</h3>
+        <div class="year">2021 | CGPA: 10</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="two-col">
+        <div>
+          <h2>Certifications</h2>
+          <ul class="simple-list">
+            <li>IBM – AI Fundamentals, Project Management Fundamentals</li>
+            <li>Cisco – Cybersecurity Essentials, Networking Basics & Essentials, Intro to Data Science</li>
+            <li>Pearson & Cambridge – MePro Level 10, English Empower C1 Advanced</li>
+            <li>Oracle – AI Foundations, Cloud Infrastructure Foundations</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Achievements</h2>
+          <ul class="simple-list">
+            <li>HackerRank – 5★ Java, 3★ Problem Solving, 3★ C</li>
+            <li>CodeChef – Solved 300+ Problems</li>
+            <li>LeetCode – Solved 200+ Problems, 100 Days Badge</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hobbies</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">Journaling</span>
+        <span class="skill-tag">Listening to Music</span>
+        <span class="skill-tag">Yoga</span>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Soma Santhoshi. Built with simple HTML & CSS.</p>
+  </footer>
+
+</body>
+</html>
